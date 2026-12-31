@@ -28,6 +28,7 @@ export const ne: Dictionary = {
   nav: {
     ...en.nav,
     home: "गृहपृष्ठ",
+    events: "कार्यक्रम",
     places: "स्थानहरू",
     heritage: "सम्पदा",
     food: "खाना",
@@ -52,6 +53,32 @@ export const ne: Dictionary = {
     switchToNe: "नेपाली भाषामा हेर्नुहोस्",
     heroIllo:
       "चित्रण: बिहानको पगोडा स्काइलाइन तल बाईस वटा ढुङ्गाका धाराहरूबाट पानी बगिरहेको, र घिउका बत्तीहरू माथि तैरिरहेको",
+  },
+
+  events: {
+    ...en.events,
+    title: "कार्यक्रम", category: "प्रकार", from: "यो मितिदेखि", none: "कुनै कार्यक्रम भेटिएन।",
+    all: "सबै", community: "सामुदायिक", health: "स्वास्थ्य", culture: "संस्कृति",
+  },
+
+  myEvents: {
+    ...en.myEvents,
+    title: "मेरा कार्यक्रम", upcoming: "आउँदै", past: "बितेका", none: "अहिलेसम्म कुनै कार्यक्रम छैन।",
+  },
+
+  accountForms: {
+    ...en.accountForms,
+    signup: "खाता खोल्नुहोस्", forgot: "पासवर्ड बिर्सनुभयो", reset: "नयाँ पासवर्ड राख्नुहोस्",
+    name: "नाम", email: "इमेल", password: "पासवर्ड", confirm: "पासवर्ड पुष्टि गर्नुहोस्",
+    soon: "खाता सुविधा चाँडै आउँदैछ।",
+  },
+
+  register: {
+    ...en.register,
+    title: "दर्ता गर्नुहोस्", name: "नाम", email: "इमेल", phone: "फोन",
+    consent: "म यी विवरण आयोजकलाई दिन सहमत छु।",
+    free: "निःशुल्क", paid: "अनलाइन भुक्तानी चाँडै आउँदैछ।",
+    done: "फारम जाँच भयो। यो नमुना मात्र हो, केही सुरक्षित भएन।",
   },
 
   nudge: {
