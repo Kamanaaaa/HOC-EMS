@@ -37,6 +37,7 @@ export const en = {
 
   nav: {
     home: "Home",
+    events: "Events",
     places: "Places",
     heritage: "Heritage",
     food: "Food",
@@ -61,6 +62,28 @@ export const en = {
     switchToNe: "नेपाली भाषामा हेर्नुहोस्",
     heroIllo:
       "Illustration: twenty-two stone spouts pouring water beneath a pagoda skyline at dawn, with butter lamps floating up",
+  },
+
+  events: {
+    title: "Events", category: "Category", from: "From date", none: "No events found.",
+    all: "All", community: "Community", health: "Health", culture: "Culture",
+  },
+
+  myEvents: {
+    title: "My events", upcoming: "Upcoming", past: "Past", none: "No events yet.",
+  },
+
+  accountForms: {
+    signup: "Sign up", forgot: "Forgot password", reset: "Reset password",
+    name: "Name", email: "Email", password: "Password", confirm: "Confirm password",
+    soon: "Accounts are coming soon.",
+  },
+
+  register: {
+    title: "Register", name: "Name", email: "Email", phone: "Phone",
+    consent: "I agree to share these details with the organizer.",
+    free: "Free", paid: "Online payment is coming soon.",
+    done: "Form checked. This is a demo, so nothing was saved.",
   },
 
   /** SectionTitle pairs — { ne, en } shown together on every page. */
